@@ -1,7 +1,10 @@
+stock = ['Modelo', 'Valor', 'Stock']
+
 stock = {'8475HD': [387990,10], '2175HD': [327990,4], 'JjfFHD': [424990,1], 
               'fgdxFHD': [664990,21], '123FHD': [290890,32], '342FHD': [444990,7], 
               'GF75HD': [749990,2], 'UWU131HD': [349990,1], 'FS1230HD': [249990,0], 
                  }  
+
 productos = {'8475HD': ['HP', 15.6, '8GB', 'DD', '1T', 'Intel Core i5', 'Nvidia GTX1050'], 
                       '2175HD': ['lenovo', 14, '4GB', 'SSD', '512GB', 'Intel Core i5', 'Nvidia GTX1050'], 
                       'JjfFHD': ['Asus', 14, '16GB', 'SSD', '256GB', 'Intel Core i7', 'Nvidia RTX2080Ti'], 
@@ -16,19 +19,19 @@ productos = {'8475HD': ['HP', 15.6, '8GB', 'DD', '1T', 'Intel Core i5', 'Nvidia 
 def mostrarmenu():
     print("*"*3,"MENU PRINCIPAL","*"*3,"\n1. STOCK MARCA\n2. BÚSQUEDA POR PRECIO\n3. ACTUALIZAR PRECIO\n4. SALIR")
 def stock_marca(marca, stock, productos):
-    marca=input("Ingrese el nombre de la marca del producto:\n>").upper().strip()
-    for marca in productos:
-        print(f"{marca}: ")
-def busqueda_precio(precio_min, precio_max):
-    precio_min=int(input("Ingrese el valor minimo del producto:\n>$"))
-    precio_max=int(input("Ingrese el valor maximo del producto:\n>$"))
+    
+    if marca in productos[1]:
+        print("ya no le sé")
+def busqueda_precio(precio_min, precio_max, Valor):
     if precio_min==float or precio_max==float:
         return False
     else:
-        return True
+        for precio_min, precio_max in Valor:
+            print ("ayudeme no sé")     
 def actualizar_precio(modelo, precio):
-    modelo=input("Ingrese el modelo del producto:\n>")
-    return True
+    
+
+    return precio in stock
 
 while True:
     mostrarmenu()
@@ -37,14 +40,17 @@ while True:
     except:
         print("Procure solo colocar valores numericos y positivos de preferencia")
     if op==1:
-        print(stock_marca)
+        marca=input("Ingrese el nombre de la marca del producto:\n>").upper().strip()
+        (stock_marca)
     elif op==2:
+        precio_min=int(input("Ingrese el valor minimo del producto:\n>$"))
+        precio_max=int(input("Ingrese el valor maximo del producto:\n>$"))
         busqueda_precio
     elif op==3:
-        print("Soy el rey de los papus :V")   
+        modelo=input("Ingrese el modelo del producto:\n>")
     elif op==4:
         print("Programa Finalizado.")
         break
-    elif op>=5 or op<=0:
+    elif op>=5 or op<=0 or input:
         print("Opcion invalida, reintentar")
         
