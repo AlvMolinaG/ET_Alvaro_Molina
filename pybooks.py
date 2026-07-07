@@ -15,17 +15,36 @@ productos = {'8475HD': ['HP', 15.6, '8GB', 'DD', '1T', 'Intel Core i5', 'Nvidia 
 
 def mostrarmenu():
     print("*"*3,"MENU PRINCIPAL","*"*3,"\n1. STOCK MARCA\n2. BÚSQUEDA POR PRECIO\n3. ACTUALIZAR PRECIO\n4. SALIR")
-def stock_marca(marca):
-    marca=input("Ingrese el nombre de la marca del producto:\n>").upper()
+def stock_marca(marca, stock, productos):
+    marca=input("Ingrese el nombre de la marca del producto:\n>").upper().strip()
+    for marca in productos:
+        print(f"{marca}: ")
 def busqueda_precio(precio_min, precio_max):
-    print("jaja lol")
+    precio_min=int(input("Ingrese el valor minimo del producto:\n>$"))
+    precio_max=int(input("Ingrese el valor maximo del producto:\n>$"))
+    if precio_min==float or precio_max==float:
+        return False
+    else:
+        return True
+def actualizar_precio(modelo, precio):
+    modelo=input("Ingrese el modelo del producto:\n>")
+    return True
 
 while True:
     mostrarmenu()
     try:
-        op=int(input("Ingrese una opcion"))
-    except ValueError:
-        print("Solo valores numeros positivos")
-        if op==1:
-            stock_marca
+        op=int(input("Ingrese una opcion:\n>"))
+    except:
+        print("Procure solo colocar valores numericos y positivos de preferencia")
+    if op==1:
+        print(stock_marca)
+    elif op==2:
+        busqueda_precio
+    elif op==3:
+        print("Soy el rey de los papus :V")   
+    elif op==4:
+        print("Programa Finalizado.")
+        break
+    elif op>=5 or op<=0:
+        print("Opcion invalida, reintentar")
         
