@@ -24,10 +24,11 @@ def stock_marca(marca, stock, productos):
         print (f"{[marca]}: {[stock]}")
 def busqueda_precio(precio_min, precio_max, Valor):
     if precio_min==float or precio_max==float:
+    
         return False
     else:
-        for precio_min, precio_max in Valor:
-            print ("ayudeme no sé")     
+        for modelo in stock[{0}]:
+            print("Proximamente")
 def actualizar_precio(modelo, precio):
     modelo=input("Ingrese el modelo del producto a actualizar:\n>")
     precio=input("Ingrese el nuevo precio del producto:\n$")
@@ -40,16 +41,19 @@ while True:
         op=int(input("Ingrese una opcion:\n>"))
         if op==1:
             stock_marca
+            print("Proximamente")
         elif op==2:
             precio_min=int(input("Ingrese el valor minimo del producto:\n>$"))
             precio_max=int(input("Ingrese el valor maximo del producto:\n>$"))
             busqueda_precio
+            print("Proximamente")
         elif op==3:
             actualizar_precio
+            print("Proximamente")
         elif op==4:
             print("Programa Finalizado.")
             break
-        elif op>=5 or op<=0 or input:
+        elif op>=5 or op<=0:
             print("Opcion invalida, reintentar")
     except:
         print("Procure solo colocar valores numericos y positivos de preferencia")
